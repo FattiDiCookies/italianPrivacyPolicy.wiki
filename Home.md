@@ -1,4 +1,4 @@
-Cosa sapere per poter collaborare.
+## Cosa sapere per poter collaborare.
 
 In questa fase organizzativa del progetto è bene darsi qualche regola iniziando magari dal dare qualche linea guida sull'utilizzo di GitHub per chi non è molto pratico di questo eccezionale strumento.
 
