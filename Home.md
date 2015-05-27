@@ -10,9 +10,21 @@ Inseriamo qui alcuni articoli in Italiano su come usare GitHub:
 Alcune norme per la collaborazione 
 
 ## Committare file nel repository con estrema cura
-Committare dei file nel repository è un'operazione delicata, da fare con molta attenzione e solamente quando necessario. Coloro che godono del diritto di scrittura devono seguire scrupolosamente le regole git come ad esempio ricordare di sincronizzare sempre il progetto prima di ogni commit.
+Committare dei file nel repository è un'operazione delicata, da fare con molta attenzione e solamente quando necessario. Coloro che godono del diritto di scrittura devono seguire scrupolosamente le regole git come ad esempio:
+* ricordare di sincronizzare sempre il progetto prima di ogni commit;
+* non sovrascrivere parti altrui senza prima aver discusso la modifica in una issue specifica e mai senza autorizzazione di uno degli amministratori del progetto;
+* è possibile uplodare nuovi file da proporre al team nella directory denominata "bozze", usando anche delle subdirectory. Ricordarsi di aprire una issue specifica in merito associandogli le label "bozza", "new" e "discussione richiesta";
+* qualora il materiale che si intende proporre all'attenzione del team fosse inseribile direttamente in una issue, come ad esempio parti di testo delle policy, è bene ricorrere a questa soluzione e non ad un commit nel repository. Anche in questo caso applicare le label "bozza", "new" e "discussione richiesta";
 
 ## Scrivere in Markdown
 Chi propone parti di documenti legali, quindi semplicemente del testo e non codice, dovrebbe aver cura di uplodare solo file in formato markdown (.md) in modo che siano facilmente leggibili ed editabili direttamente da GitHub.<br>
 Per chi non conosce la sintassi (semplicissima) markdown consigliamo questa guida base:<br>
 [https://help.github.com/articles/markdown-basics/](https://help.github.com/articles/markdown-basics/)
+
+## Usare e tenere sotto controllo le ISSUES
+Le [issues](https://github.com/FattiDiCookies/italianPrivacyPolicy/issues) sono il sistema migliore per discutere delle parti del progetto.<br>
+Qualsiasi modifica del progetto dovrebbe passare prima per il vaglio del team e il modo di farlo sono proprio le issues.<br>
+Abbiamo inserito delle label da associare ad ogni issues in modo da rendere più semplice la consultazione.<br>
+**Per agevolare il lavoro di tutti, i membri del team dovrebbero tenere sotto controllo le issue costantemente**
+
+[Link alle ISSUES del progetto](https://github.com/FattiDiCookies/italianPrivacyPolicy/issues)
