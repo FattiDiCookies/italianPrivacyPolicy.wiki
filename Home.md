@@ -24,6 +24,11 @@ Chi propone parti di documenti legali, quindi semplicemente del testo e non codi
 Per chi non conosce la sintassi (semplicissima) markdown consigliamo questa guida base:<br>
 [https://help.github.com/articles/markdown-basics/](https://help.github.com/articles/markdown-basics/)
 
+### Usare i marcatori per i testi dinamici
+Dato che lo scopo di questo progetto è creare, oltre ai testi delle policy, anche un tool di configurazione è necessario che i testi dinamici delle policy, come il nome e/o l'url del sito e altri dati, vengano scritti nelle policy con dei marcatori specifici che non devono essere cambiati. I marcatori da utilizzare sono:
+* **\[\[URL SITO\]\]** *Nome del sito ES: http://example.org* 
+* **\[\[NOME SITO\]\]** *Nome del sito ES: Example.org* 
+
 ### Usare e tenere sotto controllo le ISSUES
 Le [issues](https://github.com/FattiDiCookies/italianPrivacyPolicy/issues) sono il sistema migliore per discutere delle parti del progetto.<br>
 Qualsiasi modifica del progetto dovrebbe passare prima per il vaglio del team e il modo di farlo sono proprio le issues.<br>
