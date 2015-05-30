@@ -27,7 +27,8 @@ Per chi non conosce la sintassi (semplicissima) markdown consigliamo questa guid
 ### Usare i marcatori per i testi dinamici
 Dato che lo scopo di questo progetto è creare, oltre ai testi delle policy, anche un tool di configurazione è necessario che i testi dinamici delle policy, come il nome e/o l'url del sito e altri dati, vengano scritti nelle policy con dei marcatori specifici che non devono essere cambiati. I marcatori da utilizzare sono:
 * **\[\[URL SITO\]\]** *Nome del sito ES: http://example.org* 
-* **\[\[NOME SITO\]\]** *Nome del sito ES: Example.org* 
+* **\[\[NOME SITO\]\]** *Nome del sito ES: Example.org*
+(lista incompleta) 
 
 ### Usare e tenere sotto controllo le ISSUES
 Le [issues](https://github.com/FattiDiCookies/italianPrivacyPolicy/issues) sono il sistema migliore per discutere delle parti del progetto.<br>
