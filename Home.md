@@ -1,3 +1,6 @@
+**Benvenuti nel wiki di FDC**<br>
+In queste pagine troverete alcuni consigli utili sulle modalità di partecipazione al progetto, nonché la documentazione per l'uso del nostro tool.
+
 ## Cosa sapere per poter collaborare.
 
 In questa fase organizzativa del progetto è bene darsi qualche regola iniziando magari dal dare qualche linea guida sull'utilizzo di GitHub per chi non è molto pratico di questo eccezionale strumento.
