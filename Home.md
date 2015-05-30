@@ -26,10 +26,17 @@ Per chi non conosce la sintassi (semplicissima) markdown consigliamo questa guid
 
 ### Usare i marcatori per i testi dinamici
 Dato che lo scopo di questo progetto è creare, oltre ai testi delle policy, anche un tool di configurazione è necessario che i testi dinamici delle policy, come il nome e/o l'url del sito e altri dati, vengano scritti nelle policy con dei marcatori specifici che non devono essere cambiati. I marcatori da utilizzare sono:
-* **\[\[URL SITO\]\]** *Nome del sito ES: http://example.org* 
+* **\[\[URL SITO\]\]** *URL del sito ES: http://example.org* 
 * **\[\[NOME SITO\]\]** *Nome del sito ES: Example.org*
+* **\[\[SOCIETA-RESPONSABILE\]\]** *Ragione sociale della società responsabile del trattamento dei dati personali ES: Società raccolta patate s.n.c*
+* **\[\[INDIRIZZO\]\]** *Indirizzo della società responsabile del trattamento dei dati personali ES: Via dalle Scatole 9, 00000 Scatolonia - Italia*
+* **\[\[PIVA\]\]** *Numero di Partita Iva della società responsabile del trattamento dei dati personali*
+* **\[\[NOME E COGNOME DEL RESPONSABILE\]\]** *Nome e cognome del responsabile del trattamento dei dati personali ES: Mario Rossi*
+* **\[\[EMAIL DI CONTATTO\]\]** *Indirizzo email del sito ES: info@nomesito.com*
+* **\[\[DATI PERSONALI\]\]** *Elenco dei dati personali raccolti ES: nome e cognome, indirizzo e-mail, ecc...*
+* **\[\[SCOPI RACCOLTA DATI\]\]** *Scopi della raccolta dei dati personali raccolti*
 
-(lista incompleta) 
+**Questa lista potrebbe cambiare in qualsiasi momento, ricordati di ricontrollarla prima di compilare documenti** 
 
 ### Usare e tenere sotto controllo le ISSUES
 Le [issues](https://github.com/FattiDiCookies/italianPrivacyPolicy/issues) sono il sistema migliore per discutere delle parti del progetto.<br>
