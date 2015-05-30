@@ -11,9 +11,9 @@ Alcune norme per la collaborazione
 
 ### Committare file nel repository con estrema cura
 Committare dei file nel repository è un'operazione delicata, da fare con molta attenzione e solamente quando necessario. Coloro che godono del diritto di scrittura devono seguire scrupolosamente le regole git come ad esempio:
-* ricordare di sincronizzare sempre il progetto prima di ogni commit;
-* non sovrascrivere parti altrui senza prima aver discusso la modifica in una issue specifica e mai senza autorizzazione di uno degli amministratori del progetto;
-* è possibile uplodare nuovi file da proporre al team nella directory denominata "bozze", usando anche delle subdirectory. Ricordarsi di aprire una issue specifica in merito associandogli le label "bozza", "new" e "discussione richiesta";
+* **ricordare di sincronizzare sempre** il progetto prima di ogni commit;
+* **non sovrascrivere parti altrui** senza prima aver discusso la modifica in una issue specifica e mai senza autorizzazione di uno degli amministratori del progetto;
+* **è possibile uplodare nuovi file da proporre al team nella directory denominata _"bozze"_**, usando anche delle subdirectory. Ricordarsi di aprire una issue specifica in merito associandogli le label "bozza", "new" e "discussione richiesta";
 * qualora il materiale che si intende proporre all'attenzione del team fosse inseribile direttamente in una issue, come ad esempio parti di testo delle policy, è bene ricorrere a questa soluzione e non ad un commit nel repository. Anche in questo caso applicare le label "bozza", "new" e "discussione richiesta";
 
 ### Scrivere in Markdown
