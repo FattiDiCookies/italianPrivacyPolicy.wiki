@@ -64,3 +64,97 @@ $('#privacyPolicy').fdCookieLaw({
     page: "privacy"
 });
 ``` 
+
+***
+
+## Configurazione
+
+La configurazione del tool è molto semplice e permette una notevole personalizzazione del prodotto a seconda delle esigenze del sito in cui viene utilizzato.
+La maggior parte dei parametri viene passata al plugin attraverso un file in formato json.
+
+Avere un solo file di configurazione permette di avere una configurazione separata dal javascript, di non dover passare al plugin la configurazione ogni volta e poterla modificare velocemente per adattarla ad ogni sito.<br>
+Alcuni parametri possono essere sovrascritti attraverso le opzioni del plugin, come ad esempio l'attivazione del banner o la sua posizione. Vedi il paragrafo *"Opzioni Plugin"*.
+
+Il file di configurazione è **config.json** (di seguito il contenuto)
+
+```json
+{
+    "globals": {
+        
+        "site": {
+            "name": "NomeDelSito.com",
+            "url": "http://www.nomedelsito.com",
+            "email": "info@nomedelsito.com"
+        },
+        "company": {
+            "name":"Carullis inc",
+            "address": "Via dalle scatole 00, 0000 Scatolonia (XY)",
+            "vatNumber": "XXXXXXXXXXXX",
+            "vatLabel": "P.I.:",
+            "otherCode-1": "",
+            "otherCode-2": "",
+            "otherInfo": ""
+        },
+        "administrator":{
+            "name": "Carullo Carulli"
+        }
+        
+    },
+    
+    "cookieBanner": {
+        "active": true,
+        "position":"bottom",
+        "text": {
+            "techCookies": true,
+            "profCookies": true,
+            "embedCode": true,
+            "customText": false
+        },
+        "acceptOnScroll": false,
+        "cookieName": "fdCookieLaw",
+        "cookieValue": "accepted",
+        "cookieExpire": 365
+    },
+    
+    "cookiePolicy": {
+        "url": "demo_cookiePolicy.html",
+        "services": {
+            "google-analytics": true,
+            "google-maps": true,
+            "google-adsense": true,
+            "sharethis": true,
+            "addthis": true,
+            "vimeo": true,
+            "youtube": true,
+            "social-networks": true,
+            "disqus": true
+        }
+    },
+    
+    "privacyPolicy": {
+        "url": "demo_privacyPolicy.html",
+        "personalData": [
+            "Nome e Cognome",
+            "data di nascita",
+            "sesso",
+            "indirizzo di residenza",
+            "numero di telefono", 
+            "indirizzo e-mail"
+        ],
+        "purposes": [
+            "instaurare una comunicazione richiesta dall’utente al fine di poter godere appieno dei servizi offerti dalla nostra attività",
+            "invio di future proposte commerciali legate alla nostra attività",
+            "compimento di ricerche di mercato e scopi statistici riguardanti la nostra attività",
+            "Invio di Campagne DEM e di Newsletter informative e pubblicitarie del portale"
+        ]
+        
+    }
+}
+```
+
+Il file json dovrebbe essere abbastanza intuitivo. Sostanzialmente è diviso in quattro macro-aree:
+
+1. Impostazioni Globali
+2. Informativa Breve
+3. Informativa Estesa
+4. Privacy Policy
