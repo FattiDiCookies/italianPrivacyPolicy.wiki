@@ -20,8 +20,8 @@ Committare dei file nel repository è un'operazione delicata, da fare con molta 
 * qualora il materiale che si intende proporre all'attenzione del team fosse inseribile direttamente in una issue, come ad esempio parti di testo delle policy, è bene ricorrere a questa soluzione e non ad un commit nel repository. Anche in questo caso applicare le label "bozza", "new" e "discussione richiesta";
 
 Due link per chi si avvicina per la prima volta a git:
-* [http://rogerdudler.github.io/git-guide/index.it.html] (git - la guida tascabile) per avere una priam infarinatura
-* [https://git-scm.com/book/en/v2] (il manuale completo in inglese) sul sito trovate anche il link alla traduzione italiana della versione precedente
+* [git - la guida tascabile] (http://rogerdudler.github.io/git-guide/index.it.html)  per avere una priam infarinatura
+* [il manuale completo in inglese] (https://git-scm.com/book/en/v2) sul sito trovate anche il link alla traduzione italiana della versione precedente
 
 ### Scrivere in Markdown
 Chi propone parti di documenti legali, quindi semplicemente del testo e non codice, dovrebbe aver cura di uplodare solo file in formato markdown (.md) in modo che siano facilmente leggibili ed editabili direttamente da GitHub.<br>
