@@ -1,5 +1,5 @@
 #FDC CookieLaw Tool
-Plugin jQuery per la generazione delle pagine cookie policy e privacy policy, nonché del banner di informativa breve.
+Plugin jQuery per la generazione delle pagine cookie policy e privacy policy, nonché del banner di informativa breve. Al momento questo tool non blocca preventivamente i cookie.
 
 ## Documentazione
 Documentazione sull'uso del plugin
@@ -25,6 +25,10 @@ Il plugin permette di generare:
 * Informativa estesa sull'uso dei cookie
 * Privacy Policy
 
+Puoi quindi decidere se intendi mostrare una delle pagine di policy o solo il banner di informativa breve o entrambi.
+
+***
+
 ### Cookie: Banner (informativa breve)
 Per attivare il banner è sufficiente inizializzare il plugin sull'elemento **body**
 
@@ -32,6 +36,8 @@ Per attivare il banner è sufficiente inizializzare il plugin sull'elemento **bo
 $('body').fdCookieLaw();
 ```
 I testi e la posizione del banner possono essere gestiti dal file di configurazione. Vedi il paragrafo *"Configurazione"*
+
+***
 
 ### Cookie: Informativa Estesa
 Per generare l'informativa estesa all'interno di una pagina sarà sufficiente creare un elemento nel markup associandogli una id univoca.
@@ -50,6 +56,8 @@ $('#cookiePolicy').fdCookieLaw({
 Utilizzando il plugin in questo modo verrà comunque attivato anche il banner di informativa breve (a meno che non sia stato disattivato nel file di configurazione o con apposita opzione del plugin).<br>
 Le configurazioni per la personalizzazione della pagina a seconda delle esigenze, possono essere gestite dal file di *config.json*<br>
 Vedi il paragrafo *"Configurazione"*
+
+***
 
 ### Privacy Policy
 
@@ -191,3 +199,13 @@ Il file json dovrebbe essere abbastanza intuitivo. Sostanzialmente è diviso in 
 2. Informativa Breve
 3. Informativa Estesa
 4. Privacy Policy
+
+## Opzioni Plugin
+
+Il plugin jQuery permette di poter configurare alcune opzioni specifiche per la pagina nella quale viene usato. Queste opzioni sovrascrivono eventuali opzioni identiche presenti nel file di configurazione.
+
+| Parametro  | Tipo | Valori Accettati  | Descrizione  |
+|---|---|---|---|
+| **config** | *STRING*  | *any string*  | Questo parametro serve a passare la **path del file di configurazione**.<br>La path deve essere relativa al file dove viene utilizzato il plugin  |
+| **docs** |  *STRING* | *any string* | Questo parametro serve a passare la **path del file json contenente i testi da utilizzare**.<br>La path deve essere relativa al file dove viene utilizzato il plugin  |
+| **page**  | *STRING* | *" " / "cookie" / "privacy"*  | Questo parametro serve ad indicare quale pagina caricare |
