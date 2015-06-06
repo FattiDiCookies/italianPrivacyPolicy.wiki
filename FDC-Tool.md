@@ -130,13 +130,16 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
             {
                 "catName":"stats",
                 "catLabel": "Servizi per statistiche",
+                "active": true,
                 "services": {
-                    "google-analytics": true
+                    "google-analytics": true,
+                    "shinystat": true
                 }
             },
             {
                 "catName":"sharing",
                 "catLabel": "Condivisione su Social Networks",
+                "active": true,
                 "services": {
                     "addthis": true,
                     "sharethis": true
@@ -145,25 +148,34 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
             {
                 "catName":"embed",
                 "catLabel": "Codice Incorporato",
+                "active": true,
                 "services": {
                     "google-maps": true,
-                    "vimeo": true,
                     "youtube": true,
-                    "social-networks": true
+                    "vimeo": true,
+                    "social-networks": true,
+                    "facebook-connect": true,
+                    "facebook-social-plugins": true,
+                    "twitter": true,
+                    "google+": true
                 }
             },
             {
                 "catName":"comments",
                 "catLabel": "Sistemi per la gestione dei commenti",
+                "active": true,
                 "services": {
-                    "disqus": true
+                    "disqus": true,
+                    "facebook-comments": true
                 }
             },
             {
                 "catName":"adv",
                 "catLabel": "Sistemi di ADV",
+                "active": true,
                 "services": {
-                    "google-adsense": true
+                    "google-adsense": true,
+                    "adform": true
                 }
             }
     
@@ -173,7 +185,7 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
     "privacyPolicy": {
         "url": "demo_privacyPolicy.html",
         "personalData": [
-            "Nome e Cognome",
+            "nome e cognome",
             "data di nascita",
             "sesso",
             "indirizzo di residenza",
