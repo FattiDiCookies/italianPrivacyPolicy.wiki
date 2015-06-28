@@ -39,6 +39,8 @@ Dato che lo scopo di questo progetto è creare, oltre ai testi delle policy, anc
 * **\[\[EMAIL DI CONTATTO\]\]** *Indirizzo email del sito ES: info@nomesito.com*
 * **\[\[DATI PERSONALI\]\]** *Elenco dei dati personali raccolti ES: nome e cognome, indirizzo e-mail, ecc...*
 * **\[\[SCOPI RACCOLTA DATI\]\]** *Scopi della raccolta dei dati personali raccolti*
+* **\[\[PRIVACY-POLICY\]\]** *Indirizzo della privacy policy*
+* **\[\[COOKIE-POLICY\]\]** *Indirizzo della cookie policy*
 
 **Questa lista potrebbe cambiare in qualsiasi momento, ricordati di ricontrollarla prima di compilare documenti** 
 
