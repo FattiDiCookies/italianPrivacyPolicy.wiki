@@ -1,6 +1,6 @@
 ## Struttura del CDN
 
-*** Il servizio CDN non è ancora disponibile **
+**Il servizio CDN non è ancora disponibile**
 
 Il rilascio dei documenti di testo e del software per la gestione delle pagine di informativa su privacy e cookie seguono il sistema di numerazione semantico delle versioni [Semantic Versioning 2.0.0](http://semver.org/). 
 
