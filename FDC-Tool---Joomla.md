@@ -25,3 +25,44 @@ jQuery(document).on('ready',function() {
 }); 
 </script>
 ```
+
+### Joomla Backend
+Eseguita la modifica al template, sarà possibile iniziare gli ultimi interventi dal backend di joomla.
+La cosa da fare sarà creare un primo articolo che potrete chiamare come volete. Ai fini dell'esempio chiameremo il primo **cookie-policy** e il secondo **privacy-policy**. Ovviamente sarà necessario associare agli articoli una voce di uno dei menu del sito.
+
+Aprite quindi il primo articolo *cookie-policy* (utilizzando magari l'editor CodeMirror per comodità) e inserite nel contenuto il seguente codice:
+
+```html
+<div id="cookiePolicy"></div>
+
+<script>
+jQuery('#cookiePolicy').on('ready',function() {
+    jQuery('body').fdCookieLaw({
+        page: 'cookie',
+        config: "/media/fdc-tool/config.json",
+        docs: "/media/fdc-tool/docs/docs.complete.json"
+    });
+}); 
+</script>
+
+```
+
+La stessa operazione va ripetuta anche per il secondo articolo *privacy-policy* :
+
+```html
+<div id="privacyPolicy"></div>
+
+<script>
+jQuery('#privacyPolicy').on('ready',function() {
+    jQuery('body').fdCookieLaw({
+        page: 'privacy',
+        config: "/media/fdc-tool/config.json",
+        docs: "/media/fdc-tool/docs/docs.complete.json"
+    });
+}); 
+</script>
+
+```
+
+### config.json
+Come ultimo step, aprite con un editor il file di configurazione *media/fdc-tool/config.json* ed editatelo secondo le vostre esigenze. 
