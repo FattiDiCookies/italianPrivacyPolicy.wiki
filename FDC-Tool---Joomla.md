@@ -1,4 +1,5 @@
-Al momento non esiste una versione nativa del plugin per Joomla: &Egrave; possibile però integrare il pacchetto in modo manuale. L'operazione è molto semplice ma richiede alcuni passaggi necessari che devono essere eseguiti alla lettera. Prima di tutto sarà necessario scaricare il tool ed uplodare via ftp la cartella fdc-tool all'interno del vostro sito. 
+Al momento non esiste una versione nativa del plugin per Joomla.<br> 
+&Egrave; possibile però integrare il pacchetto in modo manuale. L'operazione è molto semplice ma richiede alcuni passaggi necessari che devono essere eseguiti alla lettera. Prima di tutto sarà necessario scaricare il tool ed uplodare via ftp la cartella fdc-tool all'interno del vostro sito. 
 Ai fini di questa guida utilizzeremo la directory *"media"* come contenitore del tool. 
 Avremo quindi il tool in *"http://www.example.org/media/fdc-tool/"*.
 
