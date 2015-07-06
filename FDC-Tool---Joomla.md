@@ -37,8 +37,8 @@ Aprite quindi il primo articolo *cookie-policy* (utilizzando magari l'editor Cod
 <div id="cookiePolicy"></div>
 
 <script>
-jQuery('#cookiePolicy').on('ready',function() {
-    jQuery('body').fdCookieLaw({
+jQuery(document).on('ready',function() {
+    jQuery('#cookiePolicy').fdCookieLaw({
         page: 'cookie',
         config: "/media/fdc-tool/config.json",
         docs: "/media/fdc-tool/docs/docs.complete.json"
@@ -54,8 +54,8 @@ La stessa operazione va ripetuta anche per il secondo articolo *privacy-policy* 
 <div id="privacyPolicy"></div>
 
 <script>
-jQuery('#privacyPolicy').on('ready',function() {
-    jQuery('body').fdCookieLaw({
+jQuery(document).on('ready',function() {
+    jQuery('#privacyPolicy').fdCookieLaw({
         page: 'privacy',
         config: "/media/fdc-tool/config.json",
         docs: "/media/fdc-tool/docs/docs.complete.json"
