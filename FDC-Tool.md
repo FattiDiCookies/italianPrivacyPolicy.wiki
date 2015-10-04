@@ -222,3 +222,4 @@ Il plugin jQuery permette di poter configurare alcune opzioni specifiche per la 
 | **docs** |  *STRING* | *any string* | Questo parametro serve a passare la **path del file json contenente i testi da utilizzare**.<br>La path deve essere relativa al file dove viene utilizzato il plugin  |
 | **page**  | *STRING* | *" " / "cookie" / "privacy"*  | Questo parametro serve ad indicare quale pagina caricare |
 | **callbackOnAccepted**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando la cookie policy è stata accettata.|
+| **debug**  | *BOOL* | *true / false*  | Questo parametro serve ad attivare/disattivare il debug in console|
