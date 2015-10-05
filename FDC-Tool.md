@@ -16,6 +16,11 @@ Il tool richiede l'inclusione del file css, della libreria [jQuery](http://jquer
 <script src="fdc-tool/js/jquery.fdCookieLaw.js"></script>
 ```
 
+#### Bower
+&Egrave; possibile scaricare e gestire il pacchetto usando **[Bower](http://bower.io/)**
+
+`$ bower install italian-privacy-policy --save-dev`
+
 ***
 
 ### Uso del plugin
