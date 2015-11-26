@@ -10,3 +10,18 @@ $(document).on('ready',function() {
     });
 }); 
 ```
+
+### Rifiuto del consenso
+Come prescrive la legge, è necessario gestire anche il rifiuto del consenso con la conseguente necessità di disabilitare, al momento del click di rifiuto, ogni servizio che rilascia cookie, nonché cancellare i cookie già rilasciati. Per questa ragione, è stato inserito nell'informativa estesa, un pulsante di rifiuto, visibile solo dopo aver accettato la policy. Al click su questo pulsante viene eseguita una funzione di callback che è possibile utilizzare per le operazioni descritte.
+
+La funzione di callback al rifiuto può essere gestita con l'opzione **callbackOnRejected** del plugin, come mostrato nell'esempio di seguito:
+
+```javascript
+$(document).on('ready',function() {
+    $('body').fdCookieLaw({
+        callbackOnRejected: function() {
+            alert('callbackOnRejected: Cookie Policy Rejected!');
+        }
+    });
+}); 
+```
