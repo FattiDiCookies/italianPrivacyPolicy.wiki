@@ -40,7 +40,15 @@ Per attivare il banner è sufficiente inizializzare il plugin sull'elemento **bo
 ```javascript
 $('body').fdCookieLaw();
 ```
-I testi e la posizione del banner possono essere gestiti dal file di configurazione. Vedi il paragrafo *"Configurazione"*
+Ricordate che se la struttura dei file non corrisponde a quella del pacchetto è necessario indicare al plugin l'ubicazione dei file json di configurazione e documenti:
+```javascript
+$('body').fdCookieLaw({
+    docs: "path/to/docs.complete.json",
+    config: "path/to/config.json"
+});
+```
+I testi e la posizione del banner possono essere gestiti dal file di configurazione. <br>
+Vedi il paragrafo *"Configurazione"*
 
 ***
 
@@ -226,5 +234,8 @@ Il plugin jQuery permette di poter configurare alcune opzioni specifiche per la 
 | **config** | *STRING*  | *any string*  | Questo parametro serve a passare la **path del file di configurazione**.<br>La path deve essere relativa al file dove viene utilizzato il plugin  |
 | **docs** |  *STRING* | *any string* | Questo parametro serve a passare la **path del file json contenente i testi da utilizzare**.<br>La path deve essere relativa al file dove viene utilizzato il plugin  |
 | **page**  | *STRING* | *" " / "cookie" / "privacy"*  | Questo parametro serve ad indicare quale pagina caricare |
+| **banner**  | *STRING* | *" " / "cookie" / "privacy"*  | Questo parametro serve ad attivare/disattivare il banner |
 | **callbackOnAccepted**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando la cookie policy è stata accettata.|
+| **callbackOnRejected**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando il consenso all'uso dei cookie viene ritirato dopo essere stato precedentemente dato.|
+| **bootstrap**  | *FUNCTION* | *any function*  | Attiva il markup e le funzioni javascript (accordion nella cookie policy) di Bootstrap.|
 | **debug**  | *BOOL* | *true / false*  | Questo parametro serve ad attivare/disattivare il debug in console|
