@@ -236,6 +236,7 @@ Il plugin jQuery permette di poter configurare alcune opzioni specifiche per la 
 | **page**  | *STRING* | *" " / "cookie" / "privacy"*  | Questo parametro serve ad indicare quale pagina caricare |
 | **banner**  | *BOOL* | *true / false*  | Questo parametro serve ad attivare/disattivare il banner |
 | **callbackOnAccepted**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando la cookie policy è stata accettata.|
-| **callbackOnRejected**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando il consenso all'uso dei cookie viene ritirato dopo essere stato precedentemente dato.|
+| **callbackOnNotAccepted**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback al caricamento della pagina e solo quando la cookie policy NON è stata accettata. Questa funzione non viene lanciata quando l'utente ritira il consenso con il click.|
+| **callbackOnRejected**  | *FUNCTION* | *any function*  | Questo parametro serve a lanciare una funzione di callback solo quando il consenso all'uso dei cookie viene ritirato (attraverso click su apposito pulsante) dopo essere stato precedentemente dato.|
 | **bootstrap**  | *BOOL* | *true / false*  | Attiva il markup e le funzioni javascript (accordion nella cookie policy) di Bootstrap.|
 | **debug**  | *BOOL* | *true / false*  | Questo parametro serve ad attivare/disattivare il debug in console|
