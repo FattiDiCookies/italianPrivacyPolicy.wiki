@@ -4,8 +4,6 @@ Plugin jQuery per la generazione delle pagine cookie policy e privacy policy, no
 ## Documentazione
 Documentazione sull'uso del plugin
 
-**Questo tool è ancora in versione Alpha quindi le API potrebbero cambiare in qualsiasi momento.**
-
 ### Installazione
 
 Il tool richiede l'inclusione del file css, della libreria [jQuery](http://jquery.com) e del plugin **jquery.fdCookieLaw.js**
