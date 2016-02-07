@@ -6,13 +6,13 @@ Questo articolo illustra tutte le possibilità offerte dal plugin *fdCookieLaw* 
 
 Il plugin *fdCookieLaw* offre tre diverse funzioni di callback associate alla cookie policy. Grazie alle funzioni di callback è possibile eseguire anche i blocchi preventivi per alcuni servizi ([vedi come](https://github.com/FattiDiCookies/italianPrivacyPolicy/wiki/FDC-Tool---Blocco-Preventivo)).
 
-### callbackOnAccepted
+#### callbackOnAccepted
 Questa callback viene lanciata ogni volta che il plugin viene inizializzato, ma solo nel caso in cui la policy sia stata precedentemente accetta. La stessa funzione viene lanciata anche al momento del click su uno dei pulsanti di accettazione della policy.
 
-### callbackOnNotAccepted 
+#### callbackOnNotAccepted 
 Questa callback viene lanciata ogni volta che il plugin viene inizializzato, ma solo nel caso in cui la policy NON sia stata precedentemente accetta. Questa funzione NON viene lanciata al momento del click su uno dei pulsanti di rifiuto della policy.
 
-### callbackOnRejected
+#### callbackOnRejected
 Questa funzione viene lanciata solo al momento del click su uno dei pulsanti di rifiuto della policy.
 
 ## Esempio di uso delle callbacks
