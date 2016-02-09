@@ -2,6 +2,15 @@ Una parte fondamentale della CookieLaw consiste nella gestione del consenso da p
 
 Questo articolo illustra tutte le possibilità offerte dal plugin *fdCookieLaw* in merito alla gestione del consenso.
 
+Come funziona
+
+Per gestire al meglio le scelte dell'utente in merito all'installazione sul suo dispositivo di cookie di profilazione, questo plugin utilizza (ironia della sorte) due cookie di tipo tecnico: *fdCookieLaw* e *fdCookieLaw_services*. Al momento del primo avvio (prima volta che un utente attera su una pagina in cui è presente jquery.fdCookieLaw.js) il plugin noterà che nessuno dei due cookie è presente nel browser dell'utente, cosa che verrà ovviamente interpretata come "assenza di consenso" e di conseguenza mostrerà il banner di informativa breve. Assieme al banner, il plugin lancerà una funzione di callback relativa alla mancanza di consenso: *callbackOnNotAccepted()* (vedi sotto). Questa callback può essere usata per operare dei blocchi preventivi all'installazione di cookie di profilazione. 
+
+*jquery.fdCookieLaw.js* prevede due livelli di accettazione della policy: totale e limitata. L'accettazione globale, corrisponde all'accettazione di tutta la policy, senza alcuna restrizione. Questo livello si ottiene cliccando su uno dei pulsanti di accettazione relativo a tutta la policy (pulsante OK sul banner o pulsante in calce alla cookie policy). Avendo però il plugin la possibilità di gestire il consenso anche per ogni singolo servizio, nella pagina della cookie policy, il plugin mostrerà dei pulsanti di abilitazione/disabilitazione del singolo servizio.  
+Al momento del click su uno dei pulsanti di accettazione della policy globale, il plugin nasconderà immediatamente il banner e installerà i due cookie tecnici *fdCookieLaw* e *fdCookieLaw_services* assegnando al primo il valore *"accepted"* mentre al secondo darà come valore un array contenente i nomi dei servizi abilitati (tutti nel caso specifico). Entrambi i cookie avranno la validità di 365 giorni. 
+
+A corredo del cookie generico
+
 ## Callbacks
 
 Il plugin *fdCookieLaw* offre tre diverse funzioni di callback associate alla cookie policy. Grazie alle funzioni di callback è possibile eseguire anche i blocchi preventivi per alcuni servizi ([vedi come](https://github.com/FattiDiCookies/italianPrivacyPolicy/wiki/FDC-Tool---Blocco-Preventivo)).
