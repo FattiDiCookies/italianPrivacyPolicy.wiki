@@ -94,7 +94,7 @@ La maggior parte dei parametri viene passata al plugin attraverso un file in for
 Avere un solo file di configurazione permette di avere una configurazione separata dal javascript, di non dover passare al plugin la configurazione ogni volta e poterla modificare velocemente per adattarla ad ogni sito.<br>
 Alcuni parametri possono essere sovrascritti attraverso le opzioni del plugin, come ad esempio l'attivazione del banner o la sua posizione. Vedi il paragrafo *"Opzioni Plugin"*.
 
-Il file di configurazione è **config.json** (di seguito il contenuto)
+Il file di configurazione è **config.json** v.1.3.0 o superiore (di seguito il contenuto)
 
 ```json
 {
@@ -132,6 +132,7 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
         "acceptOnScroll": false,
         "cookieName": "fdCookieLaw",
         "cookieValue": "accepted",
+        "cookieValueRejected": "rejected",
         "cookieExpire": 365
     },
     
@@ -144,7 +145,9 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
                 "active": true,
                 "services": {
                     "google-analytics": true,
-                    "shinystat": true
+                    "shinystat": true,
+                    "piwik": true,
+                    "hotjar": true
                 }
             },
             {
@@ -166,9 +169,7 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
                     "vimeo": true,
                     "social-networks": true,
                     "facebook-connect": true,
-                    "facebook-social-plugins": true,
-                    "twitter": true,
-                    "google+": true
+                    "facebook-social-plugins": true
                 }
             },
             {
@@ -186,6 +187,7 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
                 "active": true,
                 "services": {
                     "google-adsense": true,
+                    "doubleclick": true,
                     "adform": true
                 }
             }
@@ -195,6 +197,19 @@ Il file di configurazione è **config.json** (di seguito il contenuto)
     
     "privacyPolicy": {
         "url": "demo_privacyPolicy.html",
+        "deviceDataTitle": "Dati relativi al dispositivo dell'utente",
+        "deviceDataDesc": "Sono dati raccolti automaticamente dal sistema che riguardano il dispositivo con il quale viene navigato il sito. I dati così raccolti vengono conservati in forma completamente anonima e sono consultabili solo in forma aggreta. In alcuni casi l'indirizzo ip viene anonimizzato sottraendo ad esso le ultime tre cifre.",
+        "deviceData": [
+            "indirizzo internet protocol (IP)",
+            "tipo di browser",
+            "dispositivo usato per connettersi al sito",
+            "internet service provider (ISP)",
+            "data e orario di visita",
+            "pagina web di provenienza del visitatore (referral) e di uscita",
+            "numero di click"
+        ],
+        "personalDataTitle": "Dati personali dell'utente",
+        "personalDataDesc": "I dati personali dell'utente vengono rilasciati volontariamente, dove espressamente richiesto, e sono conservati secondo le modalità descritte.",
         "personalData": [
             "nome e cognome",
             "data di nascita",
