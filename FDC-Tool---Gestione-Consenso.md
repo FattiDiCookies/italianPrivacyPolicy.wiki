@@ -64,3 +64,19 @@ I cookie generati dal plugin (tutti ovviamente di tipo tecnico e quindi esenti d
 
 I cookie generati dal plugin sono due:<br>
 **fdCookieLaw** e **fdCookieLaw_services**
+
+## Controllo del consenso per i singoli servizi
+Se si ha la necessità di conoscere lo stato di accettazione di un singolo servizio è disponibile un metodo pubblico **searchService()** in grado di restituire un valore boolean (true/false) e lanciare due diverse funzioni callback a seconda dello stato del servizio.
+
+```javascript
+var plugin = $('body').data('plugin_fdCookieLaw'),
+    callbackOnTrue = function() {
+        console.log('service accpeted');
+    },
+    callbackOnFalse = function() {
+        console.log('service not accpeted');
+    };
+    
+plugin.searchService('google-analytics', callbackOnTrue, callbackOnFalse);
+
+```
