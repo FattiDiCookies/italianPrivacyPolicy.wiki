@@ -88,6 +88,8 @@ $('#privacyPolicy').fdCookieLaw({
 
 ## Configurazione
 
+_**Attenzione**: dalla versione 1.3.0 il file di configurazione è sostanzialmente cambiato. E' stata però mantenuta retro compatibilità con i file delle versioni precedenti. Dalla versione 1.5.0 i file di configurazione precedenti la 1.3.0 saranno considerati come completamente deprecati._
+
 La configurazione del tool è molto semplice e permette una notevole personalizzazione del prodotto a seconda delle esigenze del sito in cui viene utilizzato.
 La maggior parte dei parametri viene passata al plugin attraverso un file in formato json.
 
