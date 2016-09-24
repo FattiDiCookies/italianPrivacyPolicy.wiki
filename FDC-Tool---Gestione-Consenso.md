@@ -2,7 +2,7 @@ Una parte fondamentale della CookieLaw consiste nella gestione del consenso da p
 
 Questo articolo illustra tutte le possibilità offerte dal plugin *fdCookieLaw* in merito alla gestione del consenso.
 
-Come funziona
+## Come funziona
 
 Per gestire al meglio le scelte dell'utente in merito all'installazione sul suo dispositivo di cookie di profilazione, questo plugin utilizza (ironia della sorte) due cookie di tipo tecnico: **fdCookieLaw** e **fdCookieLaw_services**. <br>
 Il primo cookie **fdCookieLaw** gestisce il consenso globale, mentre il secondo **fdCookieLaw_services** contiene un elenco (array) dei nomi corrispondendi ai servizi abilitati e per i quali l'utente ha concesso il permesso all'uso dei relativi cookie di profilazione. 
@@ -66,6 +66,9 @@ I cookie generati dal plugin sono due:<br>
 **fdCookieLaw** e **fdCookieLaw_services**
 
 ## Controllo del consenso per i singoli servizi
+
+*disponibile dalla versione 1.3.4*
+
 Se si ha la necessità di conoscere lo stato di accettazione di un singolo servizio è disponibile un metodo pubblico **searchService()** in grado di restituire un valore boolean (true/false) e lanciare due diverse funzioni callback a seconda dello stato del servizio.
 
 ```javascript
