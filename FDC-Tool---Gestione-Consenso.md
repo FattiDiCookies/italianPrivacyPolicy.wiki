@@ -83,3 +83,11 @@ var plugin = $('body').data('plugin_fdCookieLaw'),
 plugin.searchService('google-analytics', callbackOnTrue, callbackOnFalse);
 
 ```
+
+## Singoli Cookie
+
+Per la gestione selettiva del consenso, **fdCookieLaw** mette a disposizione dei singoli cookie, ognuno dedicato ad un singolo servizio.<br>
+Il nome di questi cookie è formato dal nome globale scelto nel file di configurazione (default *fdCookieLaw*) più un underscore seguito dal nome del servizio (come riportato nel file di configurazione).
+ES.: *fdCookieLaw_google-analytics*
+
+Il valore di questi cookie è un boolean *true/false* associato allo stato dell'accettazione del servizio da parte dell'utente.
