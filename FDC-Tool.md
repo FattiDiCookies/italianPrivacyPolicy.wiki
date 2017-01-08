@@ -96,7 +96,7 @@ La maggior parte dei parametri viene passata al plugin attraverso un file in for
 Avere un solo file di configurazione permette di avere una configurazione separata dal javascript, di non dover passare al plugin la configurazione ogni volta e poterla modificare velocemente per adattarla ad ogni sito.<br>
 Alcuni parametri possono essere sovrascritti attraverso le opzioni del plugin, come ad esempio l'attivazione del banner o la sua posizione. Vedi il paragrafo *"Opzioni Plugin"*.
 
-Il file di configurazione è **config.json** v.1.3.0 o superiore (di seguito il contenuto)
+Il file di configurazione è **config.json** v.1.4.5 o superiore (di seguito il contenuto)
 
 ```json
 {
@@ -118,7 +118,8 @@ Il file di configurazione è **config.json** v.1.3.0 o superiore (di seguito il 
         },
         "administrator":{
             "name": "Carullo Carulli"
-        }
+        },
+        "dataStorageLocation": "Via dalle scatole X, ZIPCODE Scatolonia (XX)"
         
     },
     
