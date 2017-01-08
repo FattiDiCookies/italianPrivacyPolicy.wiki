@@ -191,7 +191,8 @@ Il file di configurazione è **config.json** v.1.4.5 o superiore (di seguito il 
                 "services": {
                     "google-adsense": true,
                     "doubleclick": true,
-                    "adform": true
+                    "adform": true,
+                    "facebook-pixel": true
                 }
             }
     
